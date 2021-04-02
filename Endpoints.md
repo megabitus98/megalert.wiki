@@ -31,14 +31,14 @@ This request will send a new sms message to a phone `number` containing the `bod
 
 **Arguments:**
 
-- `phone`: `string` _(optional)_
+- `number`: `string` _(optional)_
 
 **Response:**
 
 ```
 [
 	{
-		"phone": string,
+		"number": string,
 		"timestamp": string,
 		"message": string
 	}
